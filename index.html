@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dianitech — Paradigm-changing technology, made feasible.</title>
+  <meta name="description" content="Dianitech is an early-stage research company working toward clean fusion energy, space systems, and the biology of longer, healthier life.">
+  <meta name="theme-color" content="#05060B">
+  <meta property="og:title" content="Dianitech — Paradigm-changing technology, made feasible.">
+  <meta property="og:description" content="Dianitech is an early-stage research company working toward clean fusion energy, space systems, and the biology of longer, healthier life.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Site details live in js/config.js. Asset and style paths are relative. -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="logo" href="#hero">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="4.5" fill="none" stroke="#3DD6FF" stroke-width="1.5"/>
+          <ellipse cx="16" cy="16" rx="11.5" ry="4.6" fill="none" stroke="#8A5CFF" stroke-width="1.5" transform="rotate(-26 16 16)"/>
+          <circle cx="16" cy="16" r="1.7" fill="#FF8A3D"/>
+        </svg>
+        <span>Dianitech</span>
+      </a>
+      <nav id="site-nav" aria-label="Proposal sections">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#summary"><span>01</span> Summary</a></li>
+          <li><a class="nav-link" href="#problem"><span>02</span> Problem</a></li>
+          <li><a class="nav-link" href="#approach"><span>03</span> Approach</a></li>
+          <li><a class="nav-link" href="#pillars"><span>04</span> Pillars</a></li>
+          <li><a class="nav-link" href="#roadmap"><span>05</span> Roadmap</a></li>
+          <li><a class="nav-link" href="#why-now"><span>06</span> Why now</a></li>
+          <li><a class="nav-link" href="#founder"><span>07</span> Founder</a></li>
+          <li><a class="nav-link" href="#partner"><span>08</span> Partner</a></li>
+          <li><a class="nav-link" href="#contact"><span>09</span> Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary nav-cta" data-slot="bookingUrl" data-slot-type="booking" href="https://calendly.com/dianikaream/new-meeting" target="_blank" rel="noopener">Book a call</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="orb" aria-hidden="true">
+        <div class="orb-glow"></div>
+        <div class="orb-spin">
+          <div class="orb-ring"></div>
+        </div>
+        <div class="orb-spin orb-spin-slow">
+          <div class="orb-ring orb-ring-b"></div>
+        </div>
+        <div class="orb-core"></div>
+      </div>
+      <div class="hero-content">
+        <div class="wrap">
+          <p class="eyebrow">Dianitech · Research proposal</p>
+          <h1 id="hero-title">Paradigm-changing technology, made feasible.</h1>
+          <p class="lede">Dianitech is an early-stage research company working toward clean fusion energy, space systems, and the biology of longer, healthier life.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" data-slot="bookingUrl" data-slot-type="booking" href="https://calendly.com/dianikaream/new-meeting" target="_blank" rel="noopener">Book a research call</a>
+            <a class="btn btn-ghost" href="#summary">Read the proposal</a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#summary">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="section reveal" id="summary" aria-labelledby="summary-title">
+      <div class="wrap">
+        <div class="panel">
+          <p class="kicker"><span class="kicker-num">01</span> / Executive summary</p>
+          <h2 id="summary-title">Executive summary</h2>
+          <hr class="rule">
+          <blockquote>
+            <p>Bring cutting edge paradigm changing technology to reality in a feasible way.</p>
+          </blockquote>
+          <p class="quote-by">Kaream Justice Diani, on Dianitech's mission</p>
+          <p>Dianitech's mission is to bring cutting-edge, paradigm-changing technology to reality in a feasible way. We start with fusion, where a practical energy source would reshape what is possible in space, industry, and everyday life. From there, our long-term research interests span spacecraft and satellites, genetic engineering for cancer and agriculture, and AI. We are early stage and looking for collaborative research partners who want to help turn ambitious ideas into testable engineering.</p>
+          <ul class="facts">
+            <li><span class="fact-label">Stage</span> Early stage</li>
+            <li><span class="fact-label">Focus</span> Fusion first</li>
+            <li><span class="fact-label">Seeking</span> Research partners</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="problem" aria-labelledby="problem-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">02</span> / The problem</p>
+        <h2 id="problem-title">The hardest problems share one root: energy</h2>
+        <hr class="rule">
+        <div class="split">
+          <p>Clean, abundant energy underpins almost every ambitious goal: affordable industry, food production, access to space, and the computing that modern medicine and AI depend on. Fusion has promised that energy for decades, and it remains one of the hardest engineering problems ever attempted. Dianitech believes progress on fusion is the most feasible first step toward the larger future we want to help build.</p>
+          <div class="earth-wrap">
+            <img src="assets/earth.svg" width="280" height="280" alt="">
+          </div>
+        </div>
+        <ul class="card-grid">
+          <li class="card">
+            <h3>Energy</h3>
+            <p>Today's clean sources are limited by intermittency, geography, or scale.</p>
+          </li>
+          <li class="card">
+            <h3>Space</h3>
+            <p>Reaching and working beyond Earth is still expensive.</p>
+          </li>
+          <li class="card">
+            <h3>Health</h3>
+            <p>Cancer and aging remain unsolved.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="approach" aria-labelledby="approach-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">03</span> / Our approach</p>
+        <h2 id="approach-title">Fusion first: a magneto-inertial ignition concept <span class="tag">Concept stage</span></h2>
+        <hr class="rule">
+        <div class="split approach-split">
+          <div>
+            <p>Magneto-inertial fusion (MIF) is a family of approaches that sits between magnetic confinement, which holds plasma in magnetic fields, and inertial confinement, which compresses fuel very quickly. MIF uses magnetic fields to insulate the plasma while it is compressed, aiming to reach fusion conditions with less demanding drivers than pure inertial approaches. Dianitech is developing a concept for a MIF-style ignition device. Our next steps are to formalize the design, model it, and test its assumptions with research partners.</p>
+            <p data-slot="mifConceptDescription" data-concept-slot>The ignition concept is staged. Earlier stages are lower-cost development steps, for design, modeling, and tests. Stage 3 is the most feasible path toward ignition, and building that stage would require major capital investment, on the order of billions of dollars.</p>
+          </div>
+          <div>
+            <figure class="diagram">
+              <img src="assets/mif-concept.svg" width="640" height="760" alt="Conceptual illustration of a staged magneto-inertial fusion idea. Magnetic field lines surround a glowing fuel target, with arrows pointing inward for compression. Below, three stages progress from lower-cost development steps to a later ignition path. Not a photograph of hardware.">
+              <figcaption>Conceptual illustration</figcaption>
+            </figure>
+            <ul class="legend">
+              <li><span class="swatch swatch-core" aria-hidden="true"></span> Fuel target</li>
+              <li><span class="swatch swatch-field" aria-hidden="true"></span> Magnetic field</li>
+              <li><span class="swatch swatch-arrow" aria-hidden="true"></span> Compression</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="pillars" aria-labelledby="pillars-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">04</span> / Technology pillars</p>
+        <h2 id="pillars-title">Four pillars, one mission</h2>
+        <hr class="rule">
+        <ul class="pillar-grid">
+          <li class="pillar pillar-lead">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <ellipse cx="24" cy="24" rx="16" ry="6.5" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-28 24 24)"/>
+              <circle cx="24" cy="24" r="2" fill="currentColor"/>
+            </svg>
+            <h3>Fusion energy</h3>
+            <p>Our lead program: a concept for a MIF-style ignition device aimed at sustainable fusion power.</p>
+          </li>
+          <li class="pillar">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="18" y="18" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M18 22 H8 v8 h10 M30 22 h10 v8 H30" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M24 18 V9 M24 30 v9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <h3>Space systems</h3>
+            <p>Research interests in spacecraft and satellites, and eventually the technologies that could support living and working beyond Earth.</p>
+          </li>
+          <li class="pillar">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M16 5 C28 14 20 22 32 43" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M32 5 C20 14 28 22 16 43" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M18.5 15 H29.5 M17.5 24 H30.5 M18.5 33 H29.5" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+            <h3>Biotechnology</h3>
+            <p>Genetic engineering research aimed at cancer, and engineered organisms (GMOs) for food and sustainability.</p>
+          </li>
+          <li class="pillar">
+            <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M12 14 L24 24 L12 34 M12 24 H24 M24 24 L36 12 M24 24 H36 M24 24 L36 36"/>
+              </g>
+              <g fill="currentColor">
+                <circle cx="12" cy="14" r="2.1"/>
+                <circle cx="12" cy="24" r="2.1"/>
+                <circle cx="12" cy="34" r="2.1"/>
+                <circle cx="24" cy="24" r="2.4"/>
+                <circle cx="36" cy="12" r="2.1"/>
+                <circle cx="36" cy="24" r="2.1"/>
+                <circle cx="36" cy="36" r="2.1"/>
+              </g>
+            </svg>
+            <h3>AI and computing</h3>
+            <p>Using AI and advanced computing to accelerate research and design across the other pillars.</p>
+          </li>
+        </ul>
+        <p class="related">Related project: <span data-slot="fabricabioUrl" data-slot-type="link" data-slot-label="Fabricabio">Fabricabio</span>, a project by our founder on GitHub.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">05</span> / Roadmap</p>
+        <h2 id="roadmap-title">Roadmap</h2>
+        <hr class="rule">
+        <p class="intro-note">Phases, not dates. Nothing below is a schedule or a commitment.</p>
+        <ol class="timeline">
+          <li>
+            <h3>Phase 1 · Foundation and fusion</h3>
+            <p>Formalize the MIF ignition concept, build simulation and design tools, and form early research partnerships.</p>
+          </li>
+          <li>
+            <h3>Phase 2 · Space systems</h3>
+            <p>Explore spacecraft and satellite research, building on hardware and software engineering skills.</p>
+          </li>
+          <li>
+            <h3>Phase 3 · Biotechnology, longevity, and AI</h3>
+            <p>Begin genetic engineering research for cancer and GMOs, and apply AI across research programs.</p>
+          </li>
+          <li class="is-horizon">
+            <h3>Long horizon</h3>
+            <p>Open research questions we find inspiring, such as terraforming Mars, advanced propulsion concepts like the Alcubierre warp metric, and the science of cryopreservation and revival. These are distant goals, not planned deliverables.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="why-now" aria-labelledby="why-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">06</span> / Why now</p>
+        <h2 id="why-title">Why now</h2>
+        <hr class="rule">
+        <p>Fusion research has reached real milestones in recent years, and simulation, advanced materials, and AI-assisted design keep lowering the cost of exploring new ideas. Dianitech's approach is to be honest about stage, start with modeling and design, and work with partners who bring complementary expertise.</p>
+        <ul class="principles">
+          <li>
+            <h3>Feasibility first</h3>
+            <p>Every idea starts as a testable question.</p>
+          </li>
+          <li>
+            <h3>Hardware and software together.</h3>
+          </li>
+          <li>
+            <h3>Open to collaboration.</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="founder" aria-labelledby="founder-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">07</span> / Founder</p>
+        <h2 id="founder-title">Founder</h2>
+        <hr class="rule">
+        <div class="split founder-split">
+          <figure class="portrait">
+            <div class="portrait-frame">
+              <img src="assets/founder.jpg" width="132" height="132" alt="Kaream Justice Diani" onerror="this.onerror=null;this.src='assets/founder-placeholder.svg';">
+            </div>
+          </figure>
+          <div>
+            <p>Kaream Justice Diani is the founder of Dianitech. He spent three and a half years at Intel, first in the labs and then in the fabs, and has studied computer science since he was eight. His experience spans both hardware and software, from the processes that build chips to the code that runs on them.</p>
+            <ul class="link-list">
+              <li><span data-slot="fabricabioUrl" data-slot-type="link" data-slot-label="Fabricabio">Fabricabio</span></li>
+              <li><span data-slot="githubUrl" data-slot-type="link" data-slot-label="GitHub">GitHub</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="partner" aria-labelledby="partner-title">
+      <div class="wrap">
+        <div class="invite">
+          <div class="invite-inner">
+            <p class="kicker"><span class="kicker-num">08</span> / Partnership</p>
+            <h2 id="partner-title">Let's research together</h2>
+            <hr class="rule">
+            <p>We are looking for researchers, engineers, labs, and organizations interested in collaborative research, starting with fusion. If that sounds like you, book a call and tell us what you work on.</p>
+            <ul class="who">
+              <li>Fusion and plasma researchers</li>
+              <li>Space systems engineers</li>
+              <li>Biotech and computational biology researchers</li>
+              <li>AI and simulation specialists</li>
+            </ul>
+            <div class="cta-actions">
+              <a class="btn btn-primary" data-slot="bookingUrl" data-slot-type="booking" href="https://calendly.com/dianikaream/new-meeting" target="_blank" rel="noopener">Book a call</a>
+              <p class="cta-alt">Prefer to write? <span data-slot="contactEmail" data-slot-type="email">dianikaream@gmail.com</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-num">09</span> / Contact</p>
+        <h2 id="contact-title">Contact</h2>
+        <hr class="rule">
+        <address class="contact-block">
+          <p>Press and general inquiries: <span data-slot="contactEmail" data-slot-type="email">dianikaream@gmail.com</span>.</p>
+          <p>Research partnerships: <a data-slot="bookingUrl" data-slot-type="booking" href="https://calendly.com/dianikaream/new-meeting" target="_blank" rel="noopener">Book a call</a>.</p>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-name">Dianitech, Inc.</p>
+          <p class="footer-meta">Early-stage research company</p>
+        </div>
+        <ul class="footer-links">
+          <li>GitHub: <span data-slot="githubUrl" data-slot-type="link" data-slot-label="GitHub">GitHub</span></li>
+          <li>Fabricabio: <span data-slot="fabricabioUrl" data-slot-type="link" data-slot-label="Fabricabio">Fabricabio</span></li>
+          <li>Email: <span data-slot="contactEmail" data-slot-type="email">dianikaream@gmail.com</span></li>
+        </ul>
+      </div>
+      <p class="disclaimer">Dianitech is an early-stage company. Descriptions of future research areas are goals, not commitments.</p>
+      <p class="domain">GitHub Pages: <span data-slot="domain">https://dianikaream.github.io/Dianitech.github.io/</span></p>
+      <a class="to-top" href="#hero">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

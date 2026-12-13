@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="founderTitle founderDesc">
+  <title id="founderTitle">Founder photo placeholder</title>
+  <desc id="founderDesc">A dark silhouette with the monogram KD. Replace this file with a photograph of Kaream Justice Diani.</desc>
+  <rect width="640" height="800" fill="#0B1020"/>
+  <defs>
+    <radialGradient id="rim" cx="50%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#3DD6FF" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#8A5CFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1020" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#rim)"/>
+  <g fill="#E8ECF5">
+    <circle cx="90" cy="120" r="1.2" opacity="0.7"/>
+    <circle cx="540" cy="80" r="1.4" opacity="0.55"/>
+    <circle cx="480" cy="160" r="1" opacity="0.4"/>
+    <circle cx="140" cy="200" r="1.1" opacity="0.45"/>
+    <circle cx="560" cy="240" r="1.3" opacity="0.35"/>
+    <circle cx="70" cy="300" r="1" opacity="0.3"/>
+  </g>
+  <path d="M132 800 L188 520 Q320 400 452 520 L508 800 Z" fill="#1A243C"/>
+  <circle cx="320" cy="292" r="78" fill="#243352"/>
+  <ellipse cx="320" cy="250" rx="90" ry="18" fill="#3DD6FF" opacity="0.14"/>
+  <ellipse cx="320" cy="590" rx="130" ry="70" fill="#3DD6FF" opacity="0.07"/>
+  <g fill="none" stroke="#3DD6FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M219 500 V640"/>
+    <path d="M219 570 L285 500"/>
+    <path d="M219 570 L289 640"/>
+    <path d="M330 500 V640"/>
+    <path d="M330 500 H372 a70 70 0 0 1 0 140 H330"/>
+  </g>
+</svg>

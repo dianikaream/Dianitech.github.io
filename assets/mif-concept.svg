@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760">
+  <title>Conceptual illustration of a staged magneto-inertial fusion ignition idea</title>
+  <desc>A stylized diagram with a fuel target at the center, magnetic field lines around it, arrows pointing inward for compression, and a plasma glow at the core. Below, three stages progress from development steps to a later ignition path. Not a drawing of built hardware.</desc>
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7FCFF"/>
+      <stop offset="18%" stop-color="#3DD6FF"/>
+      <stop offset="48%" stop-color="#8A5CFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8A5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0.8 L9 5 L0 9.2 Z" fill="#FF8A3D"/>
+    </marker>
+  </defs>
+  <circle cx="320" cy="300" r="228" fill="none" stroke="#3DD6FF" stroke-width="1" stroke-dasharray="1.5 7" opacity="0.35"/>
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="320" cy="300" rx="22" ry="72" stroke="#8A5CFF" stroke-width="1.5" opacity="0.9"/>
+    <ellipse cx="320" cy="300" rx="40" ry="104" stroke="#3DD6FF" stroke-width="1.7" opacity="0.95"/>
+    <ellipse cx="320" cy="300" rx="62" ry="126" stroke="#3DD6FF" stroke-width="1.3" opacity="0.5"/>
+    <ellipse cx="320" cy="300" rx="118" ry="32" stroke="#3DD6FF" stroke-width="1.4" opacity="0.55"/>
+  </g>
+    <line x1="320.0" y1="102.0" x2="320.0" y2="168.0" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="460.0" y1="160.0" x2="413.3" y2="206.7" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="518.0" y1="300.0" x2="452.0" y2="300.0" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="460.0" y1="440.0" x2="413.3" y2="393.3" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="320.0" y1="498.0" x2="320.0" y2="432.0" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="180.0" y1="440.0" x2="226.7" y2="393.3" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="122.0" y1="300.0" x2="188.0" y2="300.0" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="180.0" y1="160.0" x2="226.7" y2="206.7" stroke="#FF8A3D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <circle cx="320" cy="300" r="86" fill="url(#core)"/>
+  <circle cx="320" cy="300" r="16" fill="none" stroke="#E8ECF5" stroke-width="1.2" opacity="0.85"/>
+  <circle cx="320" cy="300" r="5" fill="#FFFFFF"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <line x1="150" y1="640" x2="490" y2="640" stroke="#9AA3B8" stroke-width="1.2" stroke-dasharray="3 6"/>
+    <circle cx="150" cy="640" r="14" fill="#0B1020" stroke="#3DD6FF" stroke-width="1.6"/>
+    <circle cx="320" cy="640" r="18" fill="#0B1020" stroke="#8A5CFF" stroke-width="1.6"/>
+    <circle cx="500" cy="640" r="26" fill="#0B1020" stroke="#FF8A3D" stroke-width="1.8"/>
+    <circle cx="500" cy="640" r="7" fill="#3DD6FF"/>
+    <text x="150" y="684" fill="#E8ECF5" font-size="14">Stage 1</text>
+    <text x="150" y="704" fill="#9AA3B8" font-size="12">Development</text>
+    <text x="320" y="688" fill="#E8ECF5" font-size="14">Stage 2</text>
+    <text x="320" y="708" fill="#9AA3B8" font-size="12">Development</text>
+    <text x="500" y="696" fill="#E8ECF5" font-size="14">Stage 3</text>
+    <text x="500" y="716" fill="#FF8A3D" font-size="12">Ignition path</text>
+  </g>
+</svg>
